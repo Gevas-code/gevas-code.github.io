@@ -1,0 +1,9 @@
+# Preserve approved production file bytes
+* -text
+*.pdf binary
+*.xlsx binary
+*.webp binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ico binary
